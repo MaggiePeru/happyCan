@@ -10,7 +10,7 @@
     <body>
         <header>
             <div class="arriba">
-                <h1><img src="happy.jpg"alt="logo happy can"/></h1>
+                <h1><img src="happy.jpg" alt="Logo de Paseos Happy Can"/></h1>
                 <nav>
                     <ul>
                         <li><a href="index.html">HOME</a></li>
@@ -22,21 +22,21 @@
         </header>
 
         <main>
-            <form>
+            <form id="formulario">
                 <label for="nombre">NOMBRE Y APELLIDO</label>
                 <input type="text" id="nombre" class="padron" required>
 
                 <label for="correo">CORREO ELECTRÓNICO</label>
-                <input type="text" id="correo" class="padron" required placeholder="email@dominio.com">
+                <input type="email" id="correo" class="padron" required placeholder="email@dominio.com">
 
                 <label for="telefono">TELÉFONO</label>
-                <input type="text" id="telefono" class="padron" required placeholder="9xx-xxx-xxx">
+                <input type="tel" id="telefono" class="padron" required placeholder="9xx-xxx-xxx">
 
                 <label for="mensaje">MENSAJE</label>
-                <textarea cols="70" rows="10" id="mensaje" class="padron"></textarea required>
+                <textarea cols="70" rows="10" id="mensaje" class="padron" required></textarea>
 
                 <fieldset>
-                    <legend class="gustaria">¿Le gustaría separar un paseo u obtener mas informacón?</legend>
+                    <legend class="gustaria">¿Le gustaría separar un paseo u obtener más información?</legend>
                     <legend class="gustaria2">¿Cómo le gustaría que lo contactemos?</legend>
 
                     <label for="radio-email"><input type="radio" name="contacto" value="email" id="radio-email">Email</label>
@@ -45,22 +45,22 @@
                     <label for="radio-telefono"><input type="radio" name="contacto" value="telefono" id="radio-telefono">Teléfono</label>
                     
 
-                    <label for="radio-whatsapp"><input type="radio" name="contacto" value="whatsapp" id="radio-whatsapp"checked>Whatsapp</label>
+                    <label for="radio-whatsapp"><input type="radio" name="contacto" value="whatsapp" id="radio-whatsapp" checked>Whatsapp</label>
                     
                 </fieldset>
 
                 <fieldset>
                     <p>¿En qué horario le gustaría ser atendido?</p>
-                    <select>
+                    <select aria-label="Horario de atención">
                         <option>Mañana</option>
                         <option>Tarde</option>
-                        <option>NOche</option>
+                        <option>Noche</option>
                     </select>
                 </fieldset>
 
                 <label class="checkbox"><input type="checkbox" checked>Entérate de las últimas ofertas y novedades</label>
 
-                <input type="submit" value="Enviar formulario"class="enviar">
+                <input type="submit" value="Enviar formulario" class="enviar">
 
             </form>
             <table>
@@ -73,17 +73,7 @@
                 </thead>
                 <tbody>
                     <tr>
-                        <td>Lunes</td>
-                        <td>5:30h - 14h</td>
-                        <td>16h - 21h</td>
-                        </tr>
-                    <tr>
-                        <td>A</td>
-                        <td>-</td>
-                        <td>-</td>
-                    </tr>
-                    <tr>
-                        <td>Viernes</td>
+                        <td>Lunes a Viernes</td>
                         <td>5:30h - 14h</td>
                         <td>16h - 21h</td>
                     </tr>
@@ -97,9 +87,10 @@
         </main>
 
         <footer>
-            <img id= "patita" src="patita2.png"/>
-            <p class="copyright">&copy Copyright Paseos Happy Can - 2023</p>
+            <img id="patita" src="patita2.png" alt=""/>
+            <p class="copyright">&copy; Copyright Paseos Happy Can - 2023</p>
         </footer>
+        <script src="contacto.js"></script>
     </body>
 
 
