@@ -1,8 +1,8 @@
 # Paseos Happy Can — sitio web de paseo de perros
 
-[![CI](https://github.com/MaggiePeru/happycan/actions/workflows/ci.yml/badge.svg)](https://github.com/MaggiePeru/happycan/actions)
+[![CI](https://github.com/MaggiePeru/happyCan/actions/workflows/ci.yml/badge.svg)](https://github.com/MaggiePeru/happyCan/actions)
 
-**Demo:** https://maggieperu.github.io/happycan/ *(disponible cuando GitHub Pages esté activado)*
+**Demo:** https://maggieperu.github.io/happyCan/
 
 Sitio web de **tres páginas** para una empresa ficticia de paseo y cuidado de perros: inicio, servicios con precios y contacto con formulario y horarios. Primer proyecto de maquetación con **HTML5 y CSS3**, hecho en el bootcamp de Alura.
 
