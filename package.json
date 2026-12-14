@@ -1,8 +1,15 @@
 {
   "name": "happycan",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
+  "description": "Sitio web de Happy Can, paseos y cuidado de perros en La Molina (Lima).",
+  "type": "module",
   "scripts": {
-    "test": "node scripts/check-links.js"
+    "test": "node --test tests/*.test.js && npm run lint",
+    "lint": "html-validate index.html 404.html && node scripts/check-links.js",
+    "start": "npx --yes serve ."
+  },
+  "devDependencies": {
+    "html-validate": "^9.0.0"
   }
 }

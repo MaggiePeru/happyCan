@@ -1,40 +1,70 @@
-# Paseos Happy Can — sitio web de paseo de perros
+# Happy Can — sitio web de paseo de perros
 
-[![CI](https://github.com/MaggiePeru/happycan/actions/workflows/ci.yml/badge.svg)](https://github.com/MaggiePeru/happycan/actions)
+[![CI](https://github.com/MaggiePeru/happyCan/actions/workflows/ci.yml/badge.svg)](https://github.com/MaggiePeru/happyCan/actions/workflows/ci.yml)
 
-**Demo:** https://maggieperu.github.io/happycan/ *(disponible cuando GitHub Pages esté activado)*
+Sitio web de **Happy Can – Paseos y Excursiones**, un negocio real de paseo y cuidado de perros con más de 15 años en La Molina (Lima, Perú).
 
-Sitio web de **tres páginas** para una empresa ficticia de paseo y cuidado de perros: inicio, servicios con precios y contacto con formulario y horarios. Primer proyecto de maquetación con **HTML5 y CSS3**, hecho en el bootcamp de Alura.
+**Sitio en vivo:** https://maggieperu.github.io/happyCan/
 
-> **English summary:** Three-page static website for a (fictional) dog-walking business built with semantic HTML5 and CSS3: home, services and a contact page with a form and opening hours. Includes a script that checks for broken links/images in CI and automatic GitHub Pages deployment.
-
-## Páginas
-
-| Página | Contenido |
+| Escritorio | Celular |
 |---|---|
-| `index.html` | Misión, presentación, mapa de ubicación y video |
-| `servicios.html` | Paseos individuales, grupales y babysitter con precios |
-| `contacto.html` | Formulario, preferencias de contacto y tabla de horarios |
+| ![Portada en escritorio](docs/captura-escritorio.webp) | ![Portada en celular](docs/captura-celular.webp) |
 
-## Qué demuestra
+## El problema
 
-- Estructura semántica (`header`, `nav`, `main`, `section`, `footer`) y formularios con `label`, validación `required`, `type="email"` y `type="tel"`.
-- Maquetación con CSS (reset, listas, tablas, hover) y texto alternativo en las imágenes.
-- Integración de mapa de Google y video de YouTube.
-- Verificación automática de enlaces en CI y despliegue en GitHub Pages.
+El negocio recibe clientes por Facebook y WhatsApp, pero no tenía una página que respondiera rápido las preguntas de siempre: qué servicios hay, cuánto cuestan, en qué horario y cómo reservar. La primera versión de este repositorio era un ejercicio del curso de Alura: no se adaptaba al celular, no tenía datos de contacto y su formulario no enviaba nada.
 
-## Cómo verlo
+## La solución
 
-Abre `index.html` en el navegador. Para revisar enlaces rotos:
+Una página única, pensada primero para celular, cuyo objetivo es que el dueño de un perro **reserve por WhatsApp en menos de un minuto**:
 
-```bash
-npm test
+- **Formulario de reserva → WhatsApp.** Valida los datos, arma un mensaje con el nombre del cliente, el de su perro, el servicio y el horario, y abre WhatsApp listo para enviar. No necesita servidor ni base de datos.
+- **Precios y horarios visibles** sin tener que preguntar.
+- **Fotos reales de clientes** tomadas de la página de Facebook del negocio, para generar confianza.
+- **Botón flotante de WhatsApp** siempre a mano.
+
+## Detalles técnicos
+
+| Área | Qué hice |
+|---|---|
+| HTML | Semántico (`header`, `nav`, `main`, `section`, `footer`), una sola `h1`, tabla con `th scope`, formulario con `label`, `fieldset` y `legend`. |
+| CSS | Variables CSS con los colores del logo, enfoque *mobile-first* con `min-width`, `clamp()` para tipografía fluida, Grid y Flexbox, sin frameworks. |
+| JavaScript | Módulos ES. La lógica (validar, armar mensaje, crear enlace) está en funciones puras en [`js/whatsapp.js`](js/whatsapp.js), separadas del DOM en [`js/main.js`](js/main.js). |
+| Accesibilidad | Enlace "saltar al contenido", foco visible, menú con `aria-expanded` y cierre con Escape, errores con `aria-invalid` y `aria-describedby`, mensajes con `aria-live`, respeta `prefers-reduced-motion`, textos alternativos descriptivos. |
+| SEO | Meta descripción, Open Graph (vista previa al compartir por WhatsApp), datos estructurados `LocalBusiness` (JSON-LD), favicon y página 404. |
+| Rendimiento | Imágenes en WebP redimensionadas (de 2,8 MB a ~0,8 MB en total), `width`/`height` para evitar saltos, carga diferida (`loading="lazy"`) y `fetchpriority` en la foto principal. |
+| Calidad | Pruebas unitarias con `node:test`, validación de HTML con `html-validate` y revisión de enlaces rotos, todo en GitHub Actions. |
+| Despliegue | GitHub Pages automático al hacer push a `main`. |
+
+## Estructura
+
+```
+├── index.html            # Página principal
+├── 404.html              # Página de error
+├── css/styles.css        # Estilos (mobile-first)
+├── js/
+│   ├── main.js           # Menú, formulario y DOM
+│   └── whatsapp.js       # Lógica pura: validar y armar el mensaje
+├── assets/img/           # Logo, portada y fotos de clientes (WebP)
+├── tests/                # Pruebas unitarias
+├── scripts/check-links.js
+└── .github/workflows/    # CI y despliegue a GitHub Pages
 ```
 
-## Nota
+## Cómo correrlo
 
-La empresa es un ejercicio de práctica. El formulario es una **demostración**: no hay servidor y no envía datos.
+```bash
+npm install
+npm start      # servidor local en http://localhost:3000
+npm test       # pruebas + HTML válido + enlaces
+```
+
+## Próximos pasos
+
+- Dominio propio (por ejemplo, `happycan.pe`).
+- Sección de opiniones de clientes.
+- Perfil de Google Business para aparecer en Google Maps.
 
 ## Autora
 
-Madeleine — [@MaggiePeru](https://github.com/MaggiePeru)
+**Madeleine** — [@MaggiePeru](https://github.com/MaggiePeru)

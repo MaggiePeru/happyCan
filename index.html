@@ -1,82 +1,277 @@
 <!DOCTYPE html>
-<html lang="es">
-    <head>
-        <meta charset = "UTF-8">
-        <meta name="viewport" content="width=device-width">
-        <title>Paseos Happy Can</title>
-        <link rel="stylesheet" href="reset.css">
-        <link rel="stylesheet" href="servicios.css">
-        <link rel="preconnect" href="https://fonts.googleapis.com">
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&display=swap" rel="stylesheet">
-    </head>
+<html lang="es-PE" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Happy Can · Paseos y cuidado de perros en La Molina</title>
+  <meta name="description" content="Paseos individuales y grupales, excursiones y cuidado en casa para tu perro en La Molina, Lima. Más de 15 años cuidando engreídos. Reserva por WhatsApp.">
+  <meta name="theme-color" content="#73c285">
+  <link rel="canonical" href="https://maggieperu.github.io/happyCan/">
 
-    <body>
-        <header>
-            <div class="arriba">
-                <h1><img src="happy.jpg" alt="Logo de Paseos Happy Can"/></h1>
-                <nav>
-                    <ul>
-                        <li><a href="index.html">HOME</a></li>
-                        <li><a href="servicios.html">SERVICIOS</a></li>
-                        <li><a href="contacto.html">CONTACTO</a></li>
-                    </ul>
-                </nav>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Happy Can · Paseos y cuidado de perros en La Molina">
+  <meta property="og:description" content="Paseos con amor para tu engreído. Más de 15 años en La Molina. Reserva por WhatsApp.">
+  <meta property="og:image" content="https://maggieperu.github.io/happyCan/assets/img/og.jpg">
+
+  <link rel="icon" href="assets/img/icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Happy Can - Paseos y Excursiones",
+    "description": "Paseos de perros, excursiones y cuidado en casa en La Molina, Lima.",
+    "image": "https://maggieperu.github.io/happyCan/assets/img/og.jpg",
+    "telephone": ["+51990789459", "+51967914014"],
+    "email": "happycanm@hotmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "La Molina", "addressRegion": "Lima", "addressCountry": "PE" },
+    "areaServed": "La Molina, Lima",
+    "sameAs": ["https://www.facebook.com/HappyCanPaseos/"],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "05:30", "closes": "12:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "15:30", "closes": "21:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "07:00", "closes": "12:00" }
+    ],
+    "priceRange": "S/15 - S/40"
+  }
+  </script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__fila">
+      <a class="marca" href="#inicio" aria-label="Happy Can, ir al inicio">
+        <img src="assets/img/logo.webp" alt="" width="56" height="56">
+        <span>Happy Can</span>
+      </a>
+      <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">
+        <span class="menu-boton__icono" aria-hidden="true"></span>
+        <span class="visualmente-oculto">Abrir menú</span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Principal">
+        <ul>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#engreidos">Engreídos</a></li>
+          <li><a href="#horarios">Horarios</a></li>
+          <li><a class="boton boton--chico" href="#reservar">Reservar</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Portada -->
+    <section id="inicio" class="portada">
+      <div class="contenedor portada__grilla">
+        <div class="portada__texto">
+          <p class="burbuja" aria-hidden="true">¿Me sacas o me voy solo?</p>
+          <h1>Paseos con cariño para tu engreído, en La Molina</h1>
+          <p class="portada__bajada">Más de 15 años sacando a pasear perros como si fueran nuestros. Paseos individuales y grupales, excursiones y cuidado en casa cuando sales de viaje.</p>
+          <div class="portada__acciones">
+            <a class="boton boton--whatsapp" href="https://wa.me/51990789459?text=Hola%20Happy%20Can%2C%20quiero%20reservar%20un%20paseo%20para%20mi%20perrito" target="_blank" rel="noopener" data-whatsapp>
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><use href="#icono-whatsapp"/></svg>
+              Reservar por WhatsApp
+            </a>
+            <a class="enlace-flecha" href="#servicios">Ver precios</a>
+          </div>
+          <ul class="sellos">
+            <li><strong>+15</strong> años de experiencia</li>
+            <li><strong>1,1 mil</strong> seguidores en Facebook</li>
+            <li><strong>5:30 a. m.</strong> primer paseo del día</li>
+          </ul>
+        </div>
+        <figure class="portada__foto">
+          <img src="assets/img/portada.webp" alt="Perro blanco y negro con arnés verde sonriendo en el pasto durante su paseo" width="900" height="1125" fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Servicios -->
+    <section id="servicios" class="seccion">
+      <div class="contenedor">
+        <h2>Servicios y precios</h2>
+        <p class="seccion__intro">Precios de referencia. Te confirmamos el precio final por WhatsApp según la frecuencia y la zona.</p>
+        <ul class="tarifas">
+          <li class="tarifa">
+            <div class="tarifa__nombre">
+              <h3>Paseo individual</h3>
+              <p>Solo tu perro y su paseador, a su ritmo. Ideal para cachorros, abuelitos o perros que se ponen nerviosos con otros.</p>
             </div>
-        </header>
-        
-        <img class="moto" src="paseos.png" alt="Paseador de perros en moto"/>
-        <div class="foto">
+            <p class="tarifa__precio"><span>desde</span> S/ 18 <span>la hora</span></p>
+          </li>
+          <li class="tarifa">
+            <div class="tarifa__nombre">
+              <h3>Paseo grupal</h3>
+              <p>Grupos de perros que se llevan bien. Hacen ejercicio y aprenden a socializar.</p>
+            </div>
+            <p class="tarifa__precio"><span>desde</span> S/ 15 <span>la hora</span></p>
+          </li>
+          <li class="tarifa">
+            <div class="tarifa__nombre">
+              <h3>Cuidado en casa</h3>
+              <p>Cuando sales de viaje, cuidamos a tu perro en su propia casa: comida, paseos y mucho cariño.</p>
+            </div>
+            <p class="tarifa__precio"><span>desde</span> S/ 40 <span>el día</span></p>
+          </li>
+          <li class="tarifa">
+            <div class="tarifa__nombre">
+              <h3>Excursiones</h3>
+              <p>Salidas especiales fuera de la rutina para que tu engreído explore y se divierta.</p>
+            </div>
+            <p class="tarifa__precio tarifa__precio--consulta">Consulta fechas</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section id="como-funciona" class="seccion seccion--menta">
+      <div class="contenedor">
+        <h2>Así de fácil empiezas</h2>
+        <ol class="pasos">
+          <li>
+            <h3>Escríbenos</h3>
+            <p>Mándanos un WhatsApp con el nombre de tu perro, su edad y el servicio que buscas.</p>
+          </li>
+          <li>
+            <h3>Coordinamos</h3>
+            <p>Acordamos días y horario, y nos cuentas cómo es tu engreído: carácter, salud y manías.</p>
+          </li>
+          <li>
+            <h3>¡A pasear!</h3>
+            <p>Tu perro sale a su paseo a la hora acordada y vuelve cansado y feliz.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Galería -->
+    <section id="engreidos" class="seccion">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <h2>Nuestros engreídos</h2>
+          <a class="enlace-flecha" href="https://www.facebook.com/HappyCanPaseos/" target="_blank" rel="noopener">Ver más en Facebook</a>
+        </div>
+        <ul class="galeria" data-galeria>
+          <!-- Fotos reales de clientes, tomadas de la página de Facebook de Happy Can -->
+          <li><img src="assets/img/engreidos/foto03.webp" alt="Perrita con orejitas de ratón y arnés rosado paseando por la vereda" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto10.webp" alt="Perrito de pelo claro sentado en el pasto con su correa" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto11.webp" alt="Perrito con disfraz de dinosaurio verde listo para pasear" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto21.webp" alt="Cocker con pechera rosada sentado en el parque" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto26.webp" alt="Dos perritos esperando su paseo frente a una puerta de madera" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto27.webp" alt="Perrito de pelo blanco y gris con correa roja en el pasto" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto28.webp" alt="Perro marrón sonriendo con la lengua afuera" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto32.webp" alt="Perrito blanco con arnés negro durante su paseo" width="600" height="800" loading="lazy"></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Horarios y zona -->
+    <section id="horarios" class="seccion seccion--cielo">
+      <div class="contenedor dos-columnas">
+        <div>
+          <h2>Horarios y zona</h2>
+          <table class="horario">
+            <caption class="visualmente-oculto">Horario de atención</caption>
+            <thead>
+              <tr><th scope="col">Día</th><th scope="col">Mañana</th><th scope="col">Tarde</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Lunes a viernes</th><td>5:30 a. m. – 12:00 m.</td><td>3:30 p. m. – 9:00 p. m.</td></tr>
+              <tr><th scope="row">Sábado</th><td>7:00 a. m. – 12:00 m.</td><td>—</td></tr>
+            </tbody>
+          </table>
+          <p>Estamos en <strong>La Molina</strong>, cerca del Óvalo de los Cóndores (Las Viñas). Si vives en un distrito cercano, escríbenos y vemos si llegamos.</p>
+        </div>
+        <div class="mapa">
+          <iframe title="Mapa: Happy Can en La Molina" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31209.37185965488!2d-76.96423382989762!3d-12.10041027838977!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c77088e59c6b%3A0x20ebf46970432b76!2sOvalo%20De%20los%20C%C3%B3ndores!5e0!3m2!1ses-419!2spe!4v1683243353425!5m2!1ses-419!2spe" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservar -->
+    <section id="reservar" class="seccion">
+      <div class="contenedor dos-columnas dos-columnas--formulario">
+        <div>
+          <h2>Reserva tu primer paseo</h2>
+          <p>Completa los datos y se abrirá WhatsApp con tu mensaje listo para enviar. Te respondemos en nuestro horario de atención.</p>
+          <ul class="contacto-directo">
+            <li>WhatsApp: <a href="https://wa.me/51990789459" target="_blank" rel="noopener">990&nbsp;789&nbsp;459</a></li>
+            <li>Teléfono: <a href="tel:+51967914014">967&nbsp;914&nbsp;014</a></li>
+            <li><a href="mailto:happycanm@hotmail.com">happycanm@hotmail.com</a></li>
+            <li><a href="https://www.facebook.com/HappyCanPaseos/" target="_blank" rel="noopener">facebook.com/HappyCanPaseos</a></li>
+          </ul>
         </div>
 
-        <main>
-            <section class="principal">
-                <h2 class="subtitulo">SERVICIOS DE PRIMERA PARA PERRITOS</h2>
-                <img class="indivual" src="individual.jpg" alt="Perro durante un paseo individual"/>
-                <p id="mision"><strong>Nuestra misión:</strong><em> Dar el mejor servicio a nuestros engreídos; con el cariño y la dedicación que ellos se merecen, proporcionando así confianza con los dueños, cariño y amor incondicional con nuestros amados peluditos </em></p>
+        <form class="formulario" id="formulario-reserva" novalidate>
+          <div class="campo">
+            <label for="nombre">Tu nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+            <p class="campo__error" id="nombre-error" hidden></p>
+          </div>
+          <div class="campo">
+            <label for="perro">Nombre de tu perro</label>
+            <input id="perro" name="perro" type="text" required>
+            <p class="campo__error" id="perro-error" hidden></p>
+          </div>
+          <div class="campo">
+            <label for="servicio">Servicio</label>
+            <select id="servicio" name="servicio" required>
+              <option value="">Elige uno</option>
+              <option>Paseo individual</option>
+              <option>Paseo grupal</option>
+              <option>Cuidado en casa</option>
+              <option>Excursión</option>
+            </select>
+            <p class="campo__error" id="servicio-error" hidden></p>
+          </div>
+          <fieldset class="campo">
+            <legend>Horario preferido</legend>
+            <div class="opciones">
+              <label><input type="radio" name="horario" value="mañana" checked> Mañana</label>
+              <label><input type="radio" name="horario" value="tarde"> Tarde</label>
+              <label><input type="radio" name="horario" value="noche"> Noche</label>
+            </div>
+          </fieldset>
+          <div class="campo">
+            <label for="mensaje">Cuéntanos de tu perro <span class="opcional">(opcional)</span></label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="Raza, edad, si se lleva bien con otros perros…"></textarea>
+          </div>
+          <button class="boton boton--whatsapp boton--ancho" type="submit">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><use href="#icono-whatsapp"/></svg>
+            Enviar por WhatsApp
+          </button>
+          <p class="formulario__estado" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
 
-                <p id="bienvenido"><strong>Bienvenido/a a nuestra empresa</strong> de paseo de perros, esta empresa fue creada hace 18 años. Durante este tiempo, nos hemos especializado en ofrecer servicios de paseo y cuidado de mascotas, brindando tranquilidad y seguridad a nuestros clientes, y felicidad y bienestar a sus peludos compañeros.</p>
+  <footer class="pie">
+    <div class="contenedor pie__fila">
+      <img src="assets/img/logo.webp" alt="Happy Can" width="72" height="72" loading="lazy">
+      <p>Happy Can · Paseos y Excursiones<br>La Molina, Lima<br>WhatsApp <a href="https://wa.me/51990789459">990&nbsp;789&nbsp;459</a> · Teléfono <a href="tel:+51967914014">967&nbsp;914&nbsp;014</a></p>
+      <p>© <span data-anio>2026</span> Happy Can</p>
+    </div>
+  </footer>
 
-                <p>Nuestro equipo de profesionales altamente capacitados se dedica a brindar un servicio personalizado y adaptado a las necesidades de cada mascota y dueño. Nos enorgullece contar con un equipo de paseadores de perros apasionados por su trabajo, que disfrutan de pasar tiempo al aire libre con los animales, garantizando que reciban el ejercicio, la atención y el afecto que necesitan. </p>
-            </section>
+  <a class="whatsapp-flotante" href="https://wa.me/51990789459?text=Hola%20Happy%20Can%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20paseos" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="30" height="30"><use href="#icono-whatsapp"/></svg>
+  </a>
 
-            <section class="principalDos">
-                            <h3><strong>Nuestros Servicios:</strong></h3>
-                    <div class="contenido">
-                        <ul class="lista-contenido">
-                            <li class="item">Paseos Individuales</li>
-                            <li class="item">Paseos Personalizados</li>
-                            <li class="item">Babysitter o Cuidado en casa cuando sales de viaje</li>
-                            <li class="item">Excursiones</li>
-                        </ul>
-                            <p>...Y así poder cubrir todas las necesidades de nuestros clientes y sus engreídos.
-                            </p> 
-                
-                            <p>Gracias por confiar en nosotros para el cuidado de su mascota. Estamos aquí para ayudarlo y asegurarnos de que su perro reciba todo el amor y cuidado que se merece. No dude en contactarnos para más información o para reservar un servicio. <strong id="espero">¡Esperamos verlo pronto!</strong></p>
-                            <img class="indivual-c" src="individual.jpg" alt="Perro durante un paseo individual"/>
-                    </div>
-                   
-            </section>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="icono-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  </svg>
 
-            <section class="mapa">
-                <div class="mapa-principal">
-                    <h4 class="principal-U"><strong>Nuestra Ubicación:</strong></h4>
-                    <p>Nos encontramos en la Molina-viñas</p>               
-                    <iframe title="Mapa de ubicación de Happy Can" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31209.37185965488!2d-76.96423382989762!3d-12.10041027838977!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c77088e59c6b%3A0x20ebf46970432b76!2sOvalo%20De%20los%20C%C3%B3ndores!5e0!3m2!1ses-419!2spe!4v1683243353425!5m2!1ses-419!2spe" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-                </div>
-                <div class="video">
-                    <iframe width="560" height="315" src="https://www.youtube.com/embed/fMKm-ESZgT8?start=30" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
-                </div>
-                
-            </section>
-            
-        </main>
-
-        <footer>
-            <img id="patita" src="patita2.png" alt=""/>
-            <p class="copyright">&copy; Copyright Paseos Happy Can - 2023</p>
-        </footer>
-
-    </body>
+  <script type="module" src="js/main.js"></script>
+</body>
 </html>

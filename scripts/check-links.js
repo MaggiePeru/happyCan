@@ -1,26 +1,34 @@
-// Verifica que todos los archivos locales referenciados desde los HTML y CSS existan.
-const fs = require("fs");
-const path = require("path");
+// Verifica que todos los archivos locales referenciados desde HTML y CSS existan.
+import { readFileSync, existsSync, readdirSync, statSync } from "node:fs";
+import { join, dirname, relative } from "node:path";
+import { fileURLToPath } from "node:url";
 
-const raiz = path.join(__dirname, "..");
-const archivos = fs.readdirSync(raiz).filter((f) => /\.(html|css)$/.test(f));
+const raiz = join(dirname(fileURLToPath(import.meta.url)), "..");
+const ignorar = new Set(["node_modules", ".git", "_site", "scripts", "tests"]);
+
+function listar(carpeta) {
+  return readdirSync(carpeta).flatMap((nombre) => {
+    if (ignorar.has(nombre)) return [];
+    const ruta = join(carpeta, nombre);
+    return statSync(ruta).isDirectory() ? listar(ruta) : [ruta];
+  });
+}
+
+const archivos = listar(raiz).filter((f) => /\.(html|css)$/.test(f));
 let errores = 0;
 
 for (const archivo of archivos) {
-    const texto = fs.readFileSync(path.join(raiz, archivo), "utf8");
-    const patrones = archivo.endsWith(".html")
-        ? [/(?:src|href)="([^"#?]+)"/g]
-        : [/url\(["']?([^"')#?]+)["']?\)/g];
-    for (const patron of patrones) {
-        for (const [, ref] of texto.matchAll(patron)) {
-            if (/^(https?:|\/\/|data:|mailto:|tel:)/.test(ref)) continue;
-            const destino = path.join(raiz, decodeURI(ref));
-            if (!fs.existsSync(destino)) {
-                console.error(`${archivo}: no existe "${ref}"`);
-                errores++;
-            }
-        }
+  const texto = readFileSync(archivo, "utf8");
+  const patron = archivo.endsWith(".html")
+    ? /(?:src|href)="([^"#?]+)"/g
+    : /url\(["']?([^"')#?]+)["']?\)/g;
+  for (const [, ref] of texto.matchAll(patron)) {
+    if (/^(https?:|\/\/|data:|mailto:|tel:)/.test(ref) || ref === "./") continue;
+    if (!existsSync(join(dirname(archivo), decodeURI(ref)))) {
+      console.error(`${relative(raiz, archivo)}: no existe "${ref}"`);
+      errores++;
     }
+  }
 }
 
 if (errores) process.exit(1);
