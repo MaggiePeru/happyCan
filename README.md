@@ -22,6 +22,7 @@ Una página única, pensada primero para celular, cuyo objetivo es que el dueño
 - **Precios y horarios visibles** sin tener que preguntar.
 - **Fotos reales de clientes** tomadas de la página de Facebook del negocio, para generar confianza.
 - **Botón flotante de WhatsApp** siempre a mano.
+- **Mosaico con 11 fotos** de perritos clientes en la portada y la galería.
 
 ## Detalles técnicos
 
