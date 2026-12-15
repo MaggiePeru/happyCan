@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Happy Can · Paseos y cuidado de perros en La Molina</title>
-  <meta name="description" content="Paseos individuales y grupales, excursiones y cuidado en casa para tu perro en La Molina, Lima. Más de 15 años cuidando engreídos. Reserva por WhatsApp.">
+  <meta name="description" content="Paseos con cariño para tu engreído en La Molina, Lima: paseos individuales y grupales, excursiones y cuidado en casa. Más de 15 años cuidando perritos como parte de la familia. Reserva por WhatsApp.">
   <meta name="theme-color" content="#73c285">
   <link rel="canonical" href="https://maggieperu.github.io/happyCan/">
 
@@ -49,8 +49,7 @@
   <header class="cabecera">
     <div class="contenedor cabecera__fila">
       <a class="marca" href="#inicio" aria-label="Happy Can, ir al inicio">
-        <img src="assets/img/logo.webp" alt="" width="56" height="56">
-        <span>Happy Can</span>
+        <img src="assets/img/logo.webp" alt="" width="64" height="64">
       </a>
       <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu">
         <span class="menu-boton__icono" aria-hidden="true"></span>
@@ -59,84 +58,148 @@
       <nav id="menu" class="menu" aria-label="Principal">
         <ul>
           <li><a href="#servicios">Servicios</a></li>
-          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#por-que">Por qué nosotros</a></li>
           <li><a href="#engreidos">Engreídos</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
           <li><a href="#horarios">Horarios</a></li>
-          <li><a class="boton boton--chico" href="#reservar">Reservar</a></li>
+          <li class="menu__acciones">
+            <a class="boton boton--chico" href="#reservar">Reservar</a>
+            <a class="boton boton--chico boton--contorno" href="https://wa.me/51990789459" target="_blank" rel="noopener">WhatsApp</a>
+          </li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main id="contenido">
-    <!-- Portada -->
+    <!-- Portada: fondo cálido con el logo y las fotos de los engreídos -->
     <section id="inicio" class="portada">
       <div class="contenedor portada__grilla">
         <div class="portada__texto">
-          <p class="burbuja" aria-hidden="true">¿Me sacas o me voy solo?</p>
-          <h1>Paseos con cariño para tu engreído, en La Molina</h1>
-          <p class="portada__bajada">Más de 15 años sacando a pasear perros como si fueran nuestros. Paseos individuales y grupales, excursiones y cuidado en casa cuando sales de viaje.</p>
+          <img class="portada__logo" src="assets/img/logo-transparente.webp" alt="Happy Can" width="393" height="390">
+          <h1>Paseos con <svg class="corazon" viewBox="0 0 32 29" aria-label="cariño" role="img"><path d="M16 27.5S2 19 2 9.6A7.1 7.1 0 0 1 16 6.4a7.1 7.1 0 0 1 14 3.2C30 19 16 27.5 16 27.5Z" fill="currentColor"/></svg> para tu engreído, en La Molina</h1>
+          <p class="portada__bajada">Más de 15 años de experiencia, miles de paseos y el mismo compromiso: darle el mismo cuidado y amor que tú le das. Paseos individuales y grupales, excursiones y cuidado en casa cuando sales de viaje.</p>
           <div class="portada__acciones">
-            <a class="boton boton--whatsapp" href="https://wa.me/51990789459?text=Hola%20Happy%20Can%2C%20quiero%20reservar%20un%20paseo%20para%20mi%20perrito" target="_blank" rel="noopener" data-whatsapp>
+            <a class="boton boton--flecha" href="https://wa.me/51990789459?text=Hola%20Happy%20Can%2C%20quiero%20reservar%20un%20paseo%20para%20mi%20perrito" target="_blank" rel="noopener">
               <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><use href="#icono-whatsapp"/></svg>
               Reservar por WhatsApp
             </a>
-            <a class="enlace-flecha" href="#servicios">Ver precios</a>
+            <a class="boton boton--flecha boton--suave" href="#servicios">Ver precios</a>
           </div>
-          <ul class="sellos">
-            <li><strong>+15</strong> años de experiencia</li>
-            <li><strong>1,1 mil</strong> seguidores en Facebook</li>
-            <li><strong>5:30 a. m.</strong> primer paseo del día</li>
-          </ul>
         </div>
-        <figure class="portada__foto">
+        <div class="portada__fotos" aria-hidden="false">
+          <img src="assets/img/tarjeta-foto21.webp" alt="Cocker con pechera rosada sentado en el parque" width="480" height="600">
           <img src="assets/img/portada.webp" alt="Perro blanco y negro con arnés verde sonriendo en el pasto durante su paseo" width="900" height="1125" fetchpriority="high">
-        </figure>
+          <img src="assets/img/tarjeta-foto11.webp" alt="Perrito con disfraz de dinosaurio verde listo para pasear" width="480" height="600">
+        </div>
       </div>
     </section>
 
-    <!-- Servicios -->
+    <!-- Servicios: tarjetas con foto -->
     <section id="servicios" class="seccion">
       <div class="contenedor">
-        <h2>Servicios y precios</h2>
+        <h2 class="titulo-centrado">Servicios y precios</h2>
         <p class="seccion__intro">Precios de referencia. Te confirmamos el precio final por WhatsApp según la frecuencia y la zona.</p>
-        <ul class="tarifas">
-          <li class="tarifa">
-            <div class="tarifa__nombre">
+        <ul class="servicios">
+          <li class="servicio">
+            <img src="assets/img/servicios/individual.webp" alt="Perrito de pelo claro sentado en el pasto con su correa" width="640" height="480" loading="lazy">
+            <div class="servicio__cuerpo">
               <h3>Paseo individual</h3>
               <p>Solo tu perro y su paseador, a su ritmo. Ideal para cachorros, abuelitos o perros que se ponen nerviosos con otros.</p>
+              <p class="servicio__precio"><span>desde</span> S/ 18 <span>la hora</span></p>
             </div>
-            <p class="tarifa__precio"><span>desde</span> S/ 18 <span>la hora</span></p>
           </li>
-          <li class="tarifa">
-            <div class="tarifa__nombre">
+          <li class="servicio">
+            <img src="assets/img/servicios/grupal.webp" alt="Dos perritos esperando juntos su paseo" width="640" height="480" loading="lazy">
+            <div class="servicio__cuerpo">
               <h3>Paseo grupal</h3>
               <p>Grupos de perros que se llevan bien. Hacen ejercicio y aprenden a socializar.</p>
+              <p class="servicio__precio"><span>desde</span> S/ 15 <span>la hora</span></p>
             </div>
-            <p class="tarifa__precio"><span>desde</span> S/ 15 <span>la hora</span></p>
           </li>
-          <li class="tarifa">
-            <div class="tarifa__nombre">
+          <li class="servicio">
+            <img src="assets/img/servicios/casa.webp" alt="Perrito de pelo blanco y gris con correa roja en el pasto" width="640" height="480" loading="lazy">
+            <div class="servicio__cuerpo">
               <h3>Cuidado en casa</h3>
               <p>Cuando sales de viaje, cuidamos a tu perro en su propia casa: comida, paseos y mucho cariño.</p>
+              <p class="servicio__precio"><span>desde</span> S/ 40 <span>el día</span></p>
             </div>
-            <p class="tarifa__precio"><span>desde</span> S/ 40 <span>el día</span></p>
           </li>
-          <li class="tarifa">
-            <div class="tarifa__nombre">
+          <li class="servicio">
+            <img src="assets/img/servicios/excursiones.webp" alt="Perrita con orejitas de ratón y arnés rosado paseando por la vereda" width="640" height="480" loading="lazy">
+            <div class="servicio__cuerpo">
               <h3>Excursiones</h3>
               <p>Salidas especiales fuera de la rutina para que tu engreído explore y se divierta.</p>
+              <p class="servicio__precio servicio__precio--consulta">Consulta fechas</p>
             </div>
-            <p class="tarifa__precio tarifa__precio--consulta">Consulta fechas</p>
           </li>
         </ul>
       </div>
     </section>
 
-    <!-- Cómo funciona -->
-    <section id="como-funciona" class="seccion seccion--menta">
+    <!-- Por qué nosotros: filas en zigzag -->
+    <section id="por-que" class="seccion seccion--cielo">
+      <div class="contenedor contenedor--angosto">
+        <h2 class="titulo-centrado">Por qué Happy Can</h2>
+        <ul class="motivos">
+          <li class="motivo">
+            <img src="assets/img/engreidos/foto28.webp" alt="" width="600" height="800" loading="lazy">
+            <div>
+              <h3><strong>+15</strong> años de experiencia</h3>
+              <p>Llevamos más de 15 años compartiendo paseos, juegos y mimos con los perritos de La Molina. Para nosotros, cada engreído es parte de la familia.</p>
+            </div>
+          </li>
+          <li class="motivo">
+            <img src="assets/img/engreidos/foto11.webp" alt="" width="600" height="800" loading="lazy">
+            <div>
+              <h3><strong>1,1 mil</strong> seguidores en Facebook</h3>
+              <p>Publicamos las fotos de nuestros paseos para que veas a tu perro feliz. <a href="https://www.facebook.com/HappyCanPaseos/" target="_blank" rel="noopener">Míralas en Facebook</a>.</p>
+            </div>
+          </li>
+          <li class="motivo">
+            <img src="assets/img/engreidos/foto25.webp" alt="" width="600" height="800" loading="lazy">
+            <div>
+              <h3><strong>5:30 a. m.</strong> primer paseo del día</h3>
+              <p>Horarios de mañana y de tarde, de lunes a sábado, para adaptarnos a tu rutina.</p>
+            </div>
+          </li>
+        </ul>
+        <p class="centrado"><a class="boton boton--flecha" href="#reservar">Reservar un paseo</a></p>
+      </div>
+    </section>
+
+    <!-- Galería: mosaico de fotos -->
+    <section id="engreidos" class="seccion seccion--crema">
       <div class="contenedor">
-        <h2>Así de fácil empiezas</h2>
+        <h2 class="titulo-centrado">Nuestros engreídos</h2>
+        <p class="seccion__intro">Algunos de los perritos que salen a pasear con nosotros.</p>
+        <ul class="galeria">
+          <!-- Fotos reales de clientes, tomadas de la página de Facebook de Happy Can -->
+          <li><img src="assets/img/engreidos/foto02.webp" alt="Perro blanco y negro con arnés verde sonriendo en el pasto" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto21.webp" alt="Cocker con pechera rosada sentado en el parque" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto11.webp" alt="Perrito con disfraz de dinosaurio verde listo para pasear" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto28.webp" alt="Perro marrón sonriendo con la lengua afuera" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto03.webp" alt="Perrita con orejitas de ratón y arnés rosado paseando por la vereda" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto23.webp" alt="Perro beagle feliz con la lengua afuera durante su paseo" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto10.webp" alt="Perrito de pelo claro sentado en el pasto con su correa" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto25.webp" alt="Labrador negro sentado en la vereda mirando a la cámara" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto26.webp" alt="Dos perritos esperando su paseo frente a una puerta de madera" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto32.webp" alt="Perrito blanco con arnés negro durante su paseo" width="600" height="800" loading="lazy"></li>
+          <li><img src="assets/img/engreidos/foto27.webp" alt="Perrito de pelo blanco y gris con correa roja en el pasto" width="600" height="800" loading="lazy"></li>
+          <li class="galeria__mas">
+            <a href="https://www.facebook.com/HappyCanPaseos/" target="_blank" rel="noopener">
+              <strong>Ver más engreídos</strong>
+              <span>en nuestro Facebook</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Cómo funciona: pasos con flechas -->
+    <section id="como-funciona" class="seccion">
+      <div class="contenedor contenedor--angosto">
+        <h2 class="titulo-centrado">Así de fácil empiezas</h2>
         <ol class="pasos">
           <li>
             <h3>Escríbenos</h3>
@@ -153,30 +216,8 @@
         </ol>
       </div>
     </section>
-
-    <!-- Galería -->
-    <section id="engreidos" class="seccion">
-      <div class="contenedor">
-        <div class="seccion__cabecera">
-          <h2>Nuestros engreídos</h2>
-          <a class="enlace-flecha" href="https://www.facebook.com/HappyCanPaseos/" target="_blank" rel="noopener">Ver más en Facebook</a>
-        </div>
-        <ul class="galeria" data-galeria>
-          <!-- Fotos reales de clientes, tomadas de la página de Facebook de Happy Can -->
-          <li><img src="assets/img/engreidos/foto03.webp" alt="Perrita con orejitas de ratón y arnés rosado paseando por la vereda" width="600" height="800" loading="lazy"></li>
-          <li><img src="assets/img/engreidos/foto10.webp" alt="Perrito de pelo claro sentado en el pasto con su correa" width="600" height="800" loading="lazy"></li>
-          <li><img src="assets/img/engreidos/foto11.webp" alt="Perrito con disfraz de dinosaurio verde listo para pasear" width="600" height="800" loading="lazy"></li>
-          <li><img src="assets/img/engreidos/foto21.webp" alt="Cocker con pechera rosada sentado en el parque" width="600" height="800" loading="lazy"></li>
-          <li><img src="assets/img/engreidos/foto26.webp" alt="Dos perritos esperando su paseo frente a una puerta de madera" width="600" height="800" loading="lazy"></li>
-          <li><img src="assets/img/engreidos/foto27.webp" alt="Perrito de pelo blanco y gris con correa roja en el pasto" width="600" height="800" loading="lazy"></li>
-          <li><img src="assets/img/engreidos/foto28.webp" alt="Perro marrón sonriendo con la lengua afuera" width="600" height="800" loading="lazy"></li>
-          <li><img src="assets/img/engreidos/foto32.webp" alt="Perrito blanco con arnés negro durante su paseo" width="600" height="800" loading="lazy"></li>
-        </ul>
-      </div>
-    </section>
-
     <!-- Horarios y zona -->
-    <section id="horarios" class="seccion seccion--cielo">
+    <section id="horarios" class="seccion seccion--crema">
       <div class="contenedor dos-columnas">
         <div>
           <h2>Horarios y zona</h2>
@@ -199,7 +240,7 @@
     </section>
 
     <!-- Reservar -->
-    <section id="reservar" class="seccion">
+    <section id="reservar" class="seccion seccion--cielo">
       <div class="contenedor dos-columnas dos-columnas--formulario">
         <div>
           <h2>Reserva tu primer paseo</h2>
@@ -257,10 +298,11 @@
   </main>
 
   <footer class="pie">
+    <svg class="pie__pasto" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M0 40V24L5 16L10 24L15 19L20 24L24 17L28 24L33 19L38 24L44 14L50 24L54 18L58 24L63 7L68 24L72 13L76 24L80 7L84 24L88 17L92 24L96 19L100 24L106 8L112 24L116 13L120 24L124 16L128 24L133 7L138 24L142 17L146 24L152 11L158 24L164 15L170 24L174 14L178 24L183 17L188 24L194 18L200 24L206 19L212 24L218 14L224 24L229 7L234 24L239 6L244 24L250 6L256 24L261 11L266 24L270 15L274 24L280 13L286 24L290 11L294 24L300 5L306 24L311 6L316 24L321 18L326 24L330 4L334 24L339 15L344 24L349 16L354 24L359 7L364 24L368 18L372 24L378 10L384 24L389 9L394 24L400 5L406 24L412 6L418 24L422 18L426 24L431 5L436 24L442 18L448 24L452 11L456 24L462 6L468 24L473 8L478 24L484 9L490 24L494 6L498 24L503 15L508 24L514 17L520 24L525 19L530 24L534 11L538 24L542 13L546 24L551 8L556 24L561 18L566 24L570 6L574 24L579 12L584 24L588 7L592 24L598 12L604 24L610 7L616 24L621 8L626 24L630 16L634 24L638 15L642 24L646 13L650 24L656 13L662 24L666 5L670 24L676 15L682 24L687 11L692 24L696 16L700 24L705 9L710 24L716 10L722 24L726 4L730 24L736 19L742 24L747 8L752 24L757 8L762 24L767 17L772 24L777 8L782 24L786 14L790 24L794 14L798 24L803 15L808 24L812 10L816 24L822 19L828 24L832 20L836 24L842 16L848 24L854 17L860 24L865 20L870 24L874 14L878 24L884 8L890 24L894 12L898 24L903 9L908 24L913 17L918 24L922 5L926 24L931 5L936 24L941 11L946 24L950 16L954 24L958 10L962 24L968 12L974 24L979 15L984 24L990 20L996 24L1000 4L1004 24L1009 16L1014 24L1020 20L1026 24L1032 11L1038 24L1044 18L1050 24L1056 12L1062 24L1068 9L1074 24L1078 9L1082 24L1086 4L1090 24L1095 13L1100 24L1106 14L1112 24L1116 8L1120 24L1126 13L1132 24L1136 4L1140 24L1145 9L1150 24L1156 20L1162 24L1166 12L1170 24L1175 12L1180 24L1184 9L1188 24L1193 9L1198 24L1203 18L1208 24V40Z"/></svg>
     <div class="contenedor pie__fila">
       <img src="assets/img/logo.webp" alt="Happy Can" width="72" height="72" loading="lazy">
       <p>Happy Can · Paseos y Excursiones<br>La Molina, Lima<br>WhatsApp <a href="https://wa.me/51990789459">990&nbsp;789&nbsp;459</a> · Teléfono <a href="tel:+51967914014">967&nbsp;914&nbsp;014</a></p>
-      <p>© <span data-anio>2026</span> Happy Can</p>
+      <p><a href="https://www.facebook.com/HappyCanPaseos/" target="_blank" rel="noopener">Facebook</a><br>© <span data-anio>2026</span> Happy Can</p>
     </div>
   </footer>
 
